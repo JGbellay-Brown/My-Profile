@@ -1,0 +1,66 @@
+/* COLORS */
+body {
+    background-color: #f9f9f9;
+    color: #000;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+/* ID SELECTOR */
+#header {
+    background-color: hsl(200, 70%, 80%);
+    padding: 20px;
+    
+    text-align: center;
+    color: darkblue;
+    text-transform: uppercase;
+}
+
+/* CLASS SELECTOR */
+.section {
+    border: 2px solid #ccc;
+    padding: 15px;
+    margin: 20px;
+    background-color: rgb(240, 248, 255);
+}
+
+.section h2 {
+    color: rgb(0, 102, 204);
+}
+
+/* LINKS */
+a {
+    color: blue;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #333;
+    padding: 8px;
+}
+
+th {
+    background-color: #cce5ff;
+}
+
+/* IMAGE DIV */
+.profile-photo {
+    width: 200px;
+    margin: auto;
+    padding: 10px;
+    text-align: center;
+}
+
+.profile-photo img {
+    width: 100%;
+    border-radius: 10px;
+}
